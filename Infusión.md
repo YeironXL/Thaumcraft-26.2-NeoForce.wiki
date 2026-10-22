@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|Infusion]]
+
 # Infusión
 
 Ritual en el **altar de infusión** para crear objetos poderosos.
