@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|FAQ-and-Troubleshooting]]
+
 # Preguntas frecuentes y errores
 
 ### ¿Cómo consigo el Thaumonomicon?
