@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|Artifice]]
+
 # Artificio
 
 Dispositivos mágicos y mecánicos.
