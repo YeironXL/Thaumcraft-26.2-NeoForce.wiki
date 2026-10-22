@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|Getting-Started]]
+
 # Primeros pasos
 
 El inicio sigue el de Thaumcraft 6. Los nombres son los de la traducción española del juego.
