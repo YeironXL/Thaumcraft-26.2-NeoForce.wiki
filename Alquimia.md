@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|Alchemy]]
+
 # Alquimia
 
 Trabajo con **esencia** (aspectos en forma líquida). Base: el **crisol** (caldero + Salis Mundus, sobre una fuente de calor).
