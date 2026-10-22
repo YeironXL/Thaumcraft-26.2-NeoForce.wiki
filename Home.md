@@ -4,7 +4,7 @@
 
 | 🇪🇸 Español | 🇬🇧 English |
 |:---:|:---:|
-| **[[Entrar a la wiki en español|Inicio]]** | **[[Enter the English wiki|English]]** |
+| **[Entrar a la wiki en español](Inicio)** | **[Enter the English wiki](English)** |
 | Port no oficial de Thaumcraft 6.1.BETA26 a Minecraft 26.2 / NeoForge | Unofficial port of Thaumcraft 6.1.BETA26 to Minecraft 26.2 / NeoForge |
 
 Versión actual · Current version: **Thaumcraft Remaster 1.1**
