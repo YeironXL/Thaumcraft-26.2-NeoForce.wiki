@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|The-Outer-Lands]]
+
 # Tierras Exteriores (Outer Lands)
 
 > **Añadido del port.** Thaumcraft 6.1.BETA26 no incluye esta dimensión: solo dejó el bioma, texturas y claves de idioma. El port la recrea a partir de la información pública de **TC4 y TC5**. Las fuentes y lo inventado se documentan en `docs/OUTER_LANDS_FUENTES.md`.
@@ -22,7 +24,7 @@ Cada obelisco abre su propia sección del laberinto.
 | Sala de runas | Piedra rúnica que ataca con arcos y añade warp temporal |
 | Salas de araña mental | Con telarañas |
 | Salas y parches de taint | Bioma de tierras contaminadas que se extiende dentro de su sala; salas con 1–5 tentáculos gigantes |
-| Charcos | Lava, agua o muerte líquida |
+| Charcos | Lava, agua, muerte líquida o baba de flux (con borde de costra de taint), de 5 a 9 bloques de largo en los laberintos nuevos |
 | Autolanzadores antiguos | Torretas hostiles en los pasillos |
 | Decoración | Piedra incrustada (normal y brillante), cristales extraños |
 
