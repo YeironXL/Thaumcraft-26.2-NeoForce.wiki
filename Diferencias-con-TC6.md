@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|Differences-from-TC6]]
+
 # Diferencias con TC6
 
 El objetivo es reproducir TC6 6.1.BETA26 tal cual. Estas son las diferencias **deliberadas** (además de los [[añadidos de TC4/TC5|Añadidos-de-TC4-y-TC5]]).
