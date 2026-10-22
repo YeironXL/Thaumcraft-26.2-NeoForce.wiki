@@ -1,6 +1,14 @@
+🌐 **Español** · [[English|Changelog]]
+
 # Registro de cambios
 
-Resumen de las notas `ESTADO_DEL_PORT_FIX*.md`. **Thaumcraft Remaster 1.0 = fix121.**
+Resumen de las notas `ESTADO_DEL_PORT_FIX*.md`. **Thaumcraft Remaster 1.1 = fix122, 1.0 = fix121.**
+
+## Thaumcraft Remaster 1.1 (fix122)
+- **Arte**: 23 texturas de los añadidos rehechas al estilo de TC6 (arnés, cinturón, baúl, sellos nuevos, vainas y judías de maná, mesa de deconstrucción, piedras de las Tierras Exteriores, ojo, tablilla, cerradura, focos, autolanzador).
+- **Integración**: capacidades estándar de NeoForge en las máquinas y capacidad pública de esencia para otros mods (ver [[Compatibilidad|Compatibilidad]]).
+- **TC4/TC5**: foco de Descarga, Guarida túmulo y charcos nuevos en las Tierras Exteriores (los laberintos antiguos no cambian).
+- 87 gametests.
 
 ## Thaumcraft Remaster 1.0 (fix121)
 - Cinturón taumostático (TC4): bauble de cinturón, dobla la velocidad de vuelo del arnés y anula el daño por caída. Investigación `HOVERGIRDLE`.
