@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|Eldritch]]
+
 # Arcano (Eldritch)
 
 Categoría de lo sobrenatural (en el juego se llama **Arcano**). Se abre con *Adentrarse en lo Sobrenatural* en [[Fundamentos|Fundamentos]] y está ligada al **warp**.
