@@ -1,1 +1,1 @@
-Thaumcraft Remaster 1.0 · Port no oficial de Thaumcraft 6.1.BETA26 (Azanor) a NeoForge 26.2 · [Repositorio](https://github.com/YeironXL/Thaumcraft-26.2-NeoForce)
+Thaumcraft Remaster 1.1 · Port no oficial / Unofficial port of Thaumcraft 6.1.BETA26 (Azanor) to NeoForge 26.2 · [Repositorio](https://github.com/YeironXL/Thaumcraft-26.2-NeoForce)
