@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|Compatibility]]
+
 # Compatibilidad
 
 | Mod | Estado | Notas |
@@ -10,6 +12,11 @@
 | Create, Mekanism, Farmer's Delight | Solo aspectos | Ver abajo |
 | EMI | No soportado | No tiene versión para 26.2 |
 | WTHIT | No soportado | Jade cubre lo mismo |
+
+## Integración con otros mods (1.1)
+
+- Las máquinas usan las **capacidades estándar de NeoForge** (objetos y fluidos): horno infernal, pedestales, espejos, thaumatorium, rociador, prensa de gólems, urna siempre llena y crisol (agua). Funcionan con tuberías, tolvas y cintas de otros mods.
+- Hay una **capacidad pública de esencia**: los tubos de esencia se conectan a bloques de otros mods que la implementen. Documentación en `docs/API_COMPAT.md`.
 
 ## Aspectos para Create, Mekanism y Farmer's Delight
 
