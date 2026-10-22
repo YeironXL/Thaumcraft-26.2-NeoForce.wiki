@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|Installation]]
+
 # Instalación
 
 ## Requisitos
@@ -28,6 +30,6 @@ Con el launcher oficial el proceso es el mismo: instala NeoForge 26.2.0.88 y cop
 
 ## Avisos
 
-- **No dejes dos jars de Thaumcraft** en `mods` (por ejemplo, una versión fix antigua y la 1.0). Borra los antiguos antes de actualizar.
+- **No dejes dos jars de Thaumcraft** en `mods` (por ejemplo, una versión antigua y la nueva). Borra los antiguos antes de actualizar.
 - Al crear o abrir un mundo, Minecraft muestra una vez la **pantalla de ajustes experimentales**. Es normal: las Tierras Exteriores son una dimensión de datapack. Acepta para continuar.
 - **Vulkan**: si NeoForge falla al abrir la ventana con el renderizador Vulkan, pon `earlyWindowControl=false` en `config/fml.toml`.
