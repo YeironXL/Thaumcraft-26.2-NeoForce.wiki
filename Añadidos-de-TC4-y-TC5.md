@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|TC4-and-TC5-Additions]]
+
 # Añadidos de TC4 y TC5
 
 > **Nada de esta página existe en Thaumcraft 6.1.BETA26.** Son recreaciones de contenido de Thaumcraft 4 y 5, adaptadas a los sistemas de TC6. Cada una tiene un documento de fuentes en `docs/` que separa lo que viene de las wikis/foros de lo que se ha **inventado** (cifras, texturas, frecuencias).
@@ -13,6 +15,9 @@
 | Sellos Pescar, Trasvasar, Alquimia | Núcleos de gólem de TC4 | `SEALFISHING`, `SEALFLUID`, `SEALESSENTIA` (Golemancia) | `SELLOS_TC4_FUENTES.md` |
 | Focos de Protección y Caos primigenio | TC4 | `FOCUSWARD`, `FOCUSPRIMAL` (Auromancia) | `FOCOS_ESTRUCTURAS_FUENTES.md` |
 | Altar de wisps y Obelisco siniestro | TC5 | `SINISTERSHRINES` (Auromancia) | `FOCOS_ESTRUCTURAS_FUENTES.md` |
+| Foco de Descarga | TC4 | `FOCUSSHOCK` (Auromancia) | `TC45_EXTRA_FUENTES.md` |
+| Guarida túmulo (Barrow Den) | TC3/TC5 | Estructura de mundo | `TC45_EXTRA_FUENTES.md` |
+| Charcos grandes en las Tierras Exteriores | TC5 | — | `TC45_EXTRA_FUENTES.md` |
 | Tierras Exteriores | TC4/TC5 | `OCULUS` (Arcano) | `OUTER_LANDS_FUENTES.md` — ver [[Tierras Exteriores|Outer-Lands]] |
 
 ## Nodos de aura
@@ -39,4 +44,11 @@ Pescar (pesca cerca del agua), Trasvasar (llena contenedores con líquidos) y Al
 ## Focos y santuarios
 - **Protección**: hace los bloques irrompibles salvo para el dueño; las runas se ven con gafas.
 - **Caos primigenio**: efecto primal aleatorio; a veces crea taint o un nodo inestable. Aparece tras *Efecto de foco: Flux* y *Curar*.
+- **Descarga**: rayo que se puede encadenar hasta a 3 criaturas cercanas (75 % del daño en cada salto). No transforma criaturas como un rayo real.
 - **Altar de wisps** y **Obelisco siniestro**: estructuras de mundo con un nodo siniestro.
+
+## Guarida túmulo (Barrow Den)
+Montículo en llanuras y sabanas con entrada de piedra al oeste, generadores de zombi y esqueleto, un foso central con 3 cofres de botín y un nodo oscuro muy cargado que genera fuegos fatuos hostiles.
+
+## Arte
+Desde la 1.1, las texturas de todos los añadidos están hechas al estilo de TC6.
