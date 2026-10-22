@@ -1,35 +1,14 @@
 # Thaumcraft Remaster
 
-**Thaumcraft Remaster** es un port no oficial de **Thaumcraft 6.1.BETA26** (Minecraft 1.12.2, de Azanor) a **Minecraft 26.2 / NeoForge 26.2.0.88**, mantenido por YeironXL.
+<p align="center"><b>Elige tu idioma · Choose your language</b></p>
 
-Repositorio: <https://github.com/YeironXL/Thaumcraft-26.2-NeoForce>
+| 🇪🇸 Español | 🇬🇧 English |
+|:---:|:---:|
+| **[[Entrar a la wiki en español|Inicio]]** | **[[Enter the English wiki|English]]** |
+| Port no oficial de Thaumcraft 6.1.BETA26 a Minecraft 26.2 / NeoForge | Unofficial port of Thaumcraft 6.1.BETA26 to Minecraft 26.2 / NeoForge |
 
-## Estado
+Versión actual · Current version: **Thaumcraft Remaster 1.1**
 
-| | |
-|---|---|
-| Versión actual | **Thaumcraft Remaster 1.0** (interna: `6.1.BETA26-port.1-fix121`) |
-| Objetivo | Reproducir TC6 BETA26 1:1, más algunos añadidos recuperados de TC4/TC5 |
-| Pruebas | 82 gametests automáticos; cada sistema se ha comprobado en cliente |
-| Sin probar a fondo | Partidas largas de supervivencia y multijugador |
+Descargas · Downloads: [Releases](https://github.com/YeironXL/Thaumcraft-26.2-NeoForce/releases)
 
-Contenido portado: investigación y Thaumonomicon, aura (vis/flux), alquimia, artificio, auromancia (focos), infusión, golemancia, warp, criaturas, campeones y jefes. A esto se suman las Tierras Exteriores y varios añadidos de TC4/TC5 (ver [[Añadidos de TC4 y TC5|Añadidos-de-TC4-y-TC5]]).
-
-## Requisitos rápidos
-
-- Minecraft **26.2** con **NeoForge 26.2.0.88** o superior.
-- Java 25 (el launcher oficial y CurseForge lo incluyen).
-- Opcionales: **Curios** (recomendado, para los baubles), JEI y Jade.
-
-## Enlaces
-
-- [[Instalación|Instalación]]
-- [[Primeros pasos|Primeros-pasos]]
-- Categorías del Thaumonomicon: [[Fundamentos|Fundamentos]] · [[Alquimia|Alquimia]] · [[Artificio|Artificio]] · [[Auromancia|Auromancia]] · [[Infusión|Infusión]] · [[Golemancia|Golemancia]] · [[Arcano (Eldritch)|Arcano-Eldritch]]
-- [[Mundo y criaturas|Mundo-y-criaturas]] · [[Tierras Exteriores|Outer-Lands]]
-- [[Diferencias con TC6|Diferencias-con-TC6]] · [[Compatibilidad|Compatibilidad]]
-- [[Preguntas frecuentes y errores|Preguntas-frecuentes-y-errores]]
-- [[Desarrollo|Desarrollo]] · [[Registro de cambios|Registro-de-cambios]] · [[Créditos y licencia|Créditos-y-licencia]]
-
-> Thaumcraft es obra de Azanor. Este port no es oficial ni está afiliado a su autor. Ver [[Créditos y licencia|Créditos-y-licencia]].
-
+> Thaumcraft es obra de Azanor · Thaumcraft was created by Azanor.
