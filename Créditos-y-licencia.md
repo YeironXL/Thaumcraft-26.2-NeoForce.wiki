@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|Credits-and-License]]
+
 # Créditos y licencia
 
 ## Créditos
