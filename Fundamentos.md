@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|Fundamentals]]
+
 # Fundamentos
 
 Primera categoría del Thaumonomicon. Introduce la investigación y desbloquea las demás categorías.
