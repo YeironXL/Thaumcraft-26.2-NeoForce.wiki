@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|Golemancy]]
+
 # Golemancia
 
 **Gólems** fabricados por partes y controlados con **sellos**.
