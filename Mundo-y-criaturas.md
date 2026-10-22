@@ -1,3 +1,5 @@
+🌐 **Español** · [[English|World-and-Creatures]]
+
 # Mundo y criaturas
 
 ## Generación del mundo
@@ -11,7 +13,7 @@
 | Bioma **Bosque mágico** | Genera en el Overworld con su decoración |
 | Biomas Eerie y Eldritch | Registrados pero sin generar, igual que en TC6 |
 | Tierras contaminadas | Bioma del taint |
-| Nodos de aura, Obelisco sobrenatural, Altar de wisps, Obelisco siniestro | Añadidos de TC4/TC5 ([[Añadidos de TC4 y TC5|Añadidos-de-TC4-y-TC5]], [[Tierras Exteriores|Outer-Lands]]) |
+| Nodos de aura, Obelisco sobrenatural, Altar de wisps, Obelisco siniestro, Guarida túmulo | Añadidos de TC4/TC5 ([[Añadidos de TC4 y TC5|Añadidos-de-TC4-y-TC5]], [[Tierras Exteriores|Outer-Lands]]) |
 
 ## Criaturas
 
