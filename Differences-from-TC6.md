@@ -15,8 +15,30 @@ The goal is to reproduce TC6 6.1.BETA26 as it was. These are the **deliberate** 
 | Aspects from other mods | — | Optional for Create, Mekanism, Farmer's Delight and `c:` tags |
 | Warp fog with shaderpacks | Exponential fog | With a shaderpack an equivalent linear fog is sent; each shaderpack decides whether to use it |
 | Travelling Trunk | Doesn't exist | Besides TC4 behaviour, its owner picks it up by hitting it (drops with its contents) |
-| The Outer Lands | Only biome and leftovers | Full dimension recreated (see [[The Outer Lands|The-Outer-Lands]]) |
+| The Outer Lands | Only biome and leftovers | Full dimension recreated (see [The Outer Lands](The-Outer-Lands)) |
 | Integrations | — | Optional JEI and Jade; standard NeoForge capabilities and a public essentia capability |
+| Armour trims | Don't exist | Thaumium, void metal and brass as materials at the smithing table |
+| Advancements | None | A tree of 17 advancements that follows progression |
+| TC4/TC5 structures | — | Redesigned with modern blocks and archaeology; they sit on the real terrain |
+| Metal and gear textures | 1.12 style | Ingots and nuggets in the current style; tools and armour with more depth and contrast |
+| Essentia tubes | — | Optimised (same behaviour, about 20 times cheaper) |
+
+## Balance against netherite (1.5)
+TC6 was designed before netherite existed, and several of its materials fell behind today's regular gear. Each material keeps its character: thaumium is the most enchantable, and void, primal and crimson gear repair themselves.
+
+| Tools | Durability | Speed | Bonus damage | Tier |
+|---|---|---|---|---|
+| Thaumium | 500 → 900 | 7 → 7.5 | 2.5 | Diamond |
+| Void metal | 150 → 450 | 8 → 9 | 3 → 3.5 | Netherite |
+| Elemental | 1500 → 1900 | 9 → 9.5 | 3 → 3.5 | Diamond → Netherite |
+| Primal Crusher | 500 → 1400 | 8 → 10 | 4 → 4.5 | Netherite |
+| Crimson Blade | 200 → 650 | 8 → 9 | 3.5 → 4 | Netherite |
+
+| Armour | Durability | Total defense | Toughness | Knockback resistance |
+|---|---|---|---|---|
+| Thaumium | 25 → 30 | 15 → 17 | 1 → 1.5 | 0 |
+| Void metal | 10 → 22 | 20 | 1 → 2.5 | 0 → 0.05 |
+| Fortress | 40 → 42 | 19 → 20 | 3 → 3.5 | 0 → 0.1 |
 
 ## Same as TC6 (often mistaken)
 - The Eerie and Eldritch biomes are registered but don't generate.
