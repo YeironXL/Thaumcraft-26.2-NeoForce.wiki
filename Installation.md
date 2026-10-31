@@ -17,7 +17,7 @@
 | **Curios** (recommended) | curios-neoforge 16.0.0+26.2 | Bauble slots: amulet, 2 rings, belt, head, body and charm. Without Curios there are no slots for amulets, rings, head goggles, the Thaumostatic Girdle, etc. |
 | JEI | 30.42.0.237 | Crucible, Arcane Workbench, infusion, centrifuge and smelting-bonus recipes; aspects in tooltips |
 | Jade | 26.2.10 | Info for jars, crucible, Runic Matrix, tubes, centrifuge, golems… |
-| Sodium / Iris | Sodium 0.9.2, Iris 1.11.4 | Compatible. See [[Compatibility|Compatibility]] |
+| Sodium / Iris | Sodium 0.9.2, Iris 1.11.4 | Compatible. See [Compatibility](Compatibility) |
 
 ## Installing with CurseForge
 
