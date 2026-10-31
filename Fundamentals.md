@@ -8,7 +8,7 @@ The first Thaumonomicon category. It introduces research and unlocks the other c
 |---|---|
 | First Steps | Salis Mundus, Arcane Workbench, Thaumometer |
 | Kinds of Knowledge / Theorycrafting | Observation (scanning) and theory (cards at the Research Table with paper and ink) |
-| Flux · Warp | The two risks of magic (see [[Getting Started|Getting-Started]]) |
+| Flux · Warp | The two risks of magic (see [Getting Started](Getting-Started)) |
 | Ores · Plants | Cinnabar, quartz, amber; magical plants (Cinderpearl, Shimmerleaf, Vishroom…) |
 | Crystal Farming | Growing crystal clusters |
 | Primordial Pearls | High-tier material |
