@@ -1,26 +1,23 @@
-🌐 **Español** · [[English|Auromancy]]
+🌐 **Español** · [[English|Golemancy]]
 
-# Auromancia
+# Golemancia
 
-Magia de lanzamiento con **guantelete** y **focos**, alimentados por la vis del aura.
+**Gólems** fabricados por partes y controlados con **sellos**.
 
-## Focos
+## Gólems
 
-Los focos se diseñan en el **manipulador de focos** combinando piezas:
+- Se montan en la **prensa de gólems**: material (madera, hierro, arcilla, latón, taumio, metal del vacío), cabeza, brazos, piernas y complementos.
+- Mentes mecánicas y biotaumáticas (*Cerebro en un frasco*) amplían sus capacidades; también hay mejoras de visión, escalada, vuelo, rotura de bloques y combate.
+- La **campana del golemante** los controla y selecciona. Al agacharse con campana, sellos o colocador en la mano se ven a través de las paredes.
 
-| Tipo | Piezas |
+## Sellos de control
+
+| TC6 | Añadidos TC4 (ver [Añadidos de TC4 y TC5](Añadidos-de-TC4-y-TC5)) |
 |---|---|
-| Medios | Toque, Rayo, Proyectil, Nube, Mina arcana, Murciélago hechicero, Plan |
-| Efectos | Fuego, Escarcha, Aire, Tierra (elementales), Descarga (TC4), Flux, Curar, Romper, Intercambio, Maldición, Grieta |
-| Modificadores | Dispersión, Dividir |
+| Recoger, Almacenar, Vaciar, Proveer, Abastecer, Guardia, Carnicero, Usar, Cosechar, Rompebloques, Leñador | Pescar, Trasvasar, Alquimia |
 
-Tres tamaños: foco menor, avanzado y mayor (más complejidad permitida). La **bolsa de focos** guarda varios; las teclas **F/G** gestionan el foco del guantelete.
+Cada sello tiene GUI con prioridad, área, opciones y filtros. *Maestría en gólems* y *Logística de gólems* desbloquean los avanzados.
 
 ## Otros
 
-| Elemento | Qué hace |
-|---|---|
-| Pedestal de recarga | Recarga objetos con vis |
-| Amuleto de vis · Batería de vis | Recarga y almacén de vis |
-| Cargador de mesa | Alimenta la mesa arcana con vis de un área de 3×3 chunks |
-| Nodos de aura, Nodo en un tarro, focos de Protección, Caos primigenio y Descarga, Santuarios siniestros | Añadidos de TC4/TC5 (ver [Añadidos de TC4 y TC5](Añadidos-de-TC4-y-TC5)) |
+*Baúl viajero* (TC4) también está en esta categoría.
