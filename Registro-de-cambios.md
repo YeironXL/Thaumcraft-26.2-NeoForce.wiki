@@ -2,7 +2,36 @@
 
 # Registro de cambios
 
-Resumen de las notas `ESTADO_DEL_PORT_FIX*.md`. **Thaumcraft Remaster 1.1 = fix122, 1.0 = fix121.**
+Resumen de las notas `ESTADO_DEL_PORT_FIX*.md`. **Thaumcraft Remaster 1.5 = fix126, 1.4 = fix125, 1.3 = fix124, 1.2 = fix123, 1.1 = fix122, 1.0 = fix121.**
+
+## Thaumcraft Remaster 1.5 (fix126)
+- **Equilibrio frente a la netherita**: herramientas (thaumium 900 usos, vacío 450, elementales 1900 y de nivel netherita, trituradora primordial 1400, hoja carmesí 650) y armaduras (thaumium defensa 17, vacío 20 con dureza 2,5, fortaleza 20 con dureza 3,5). Ver [[Diferencias con TC6|Diferencias-con-TC6]].
+- **Ornamentos de armadura**: thaumium, metal del vacío y latón como materiales en la mesa de herrería.
+- **Logros**: árbol de 17 logros, desde el Thaumonomicón hasta la trituradora primordial.
+- **Compatibilidad**: etiquetas comunes `c:` para lingotes, pepitas, bloques de metal y ámbar.
+- **Texturas**: lingotes y pepitas con el estilo actual; herramientas y armaduras con más volumen y contraste.
+- **Estructuras**: aparecen con la frecuencia prevista (antes casi no salían) y los árboles que crecen después encima se retiran solos.
+- **Rendimiento**: tubos de esencia unas 20 veces más ligeros (1200 tubos: de 16,6 a 0,8 ms por tick).
+- **Otros**: nodos más brillantes con Bliss; caja de selección de los cristales; el jar ya no incluye herramientas de desarrollo. 102 gametests.
+
+## Thaumcraft Remaster 1.4 (fix125)
+- **Estructuras renovadas**: túmulo, altar de wisps, obelisco siniestro y obelisco eldritch con bloques actuales, sin flotar ni quedar tapadas. El obelisco eldritch es la mitad de frecuente.
+- **Shaders**: los nodos, rayos, grieta de flux y partículas se ven con shaderpacks (antes no se dibujaban); probado con 8 shaderpacks populares.
+- **Sodium**: sin el aviso "may be incompatible".
+- **Otros**: los nodos suenan a cristal al golpearlos; caja de selección de los cristales del tamaño del modelo.
+
+## Thaumcraft Remaster 1.3 (fix124)
+- **Progresión**: 13 investigaciones que no se podían completar porque pedían objetos con nombres de 1.12 (entre ellas los Ritos Carmesí, que bloqueaban toda la categoría Arcano). Ahora se traducen o, si ni siquiera existían en TC6, se ignoran como en el original.
+- **Recetas**: Triple Meat Treat (azúcar y tres carnes distintas), necesario para el Corazón verde de sustento.
+- **Interfaces**: textos pequeños nítidos en todos los tamaños de interfaz (cartas de la mesa de investigación, botones, números de aspectos…); el manipulador de focos y la torreta ya no desconectan al jugador si se abren con lag; etiquetas cortadas quitadas en spa, sifón y mesa de deconstrucción; JEI deja libre el lateral del manipulador.
+- **Jade y JEI**: información de los bloques nuevos (sifón, batería de vis, cerebro, condensador, lámparas, estandartes) y páginas de ayuda.
+- **Otros**: colocador de obelisco (creativo), textos que faltaban, objetos sin uso ocultos de la pestaña creativa, perla primordial visible.
+- Pruebas nuevas: árbol de investigación completo (las 164 se completan paso a paso), auditoría de contenido y máquinas alimentadas por tubos. 100 gametests.
+
+## Thaumcraft Remaster 1.2 (fix123)
+- **Bloques y objetos de TC6 que estaban vacíos**: urnas, cajas y bolsas de botín; lámparas de crecimiento y fertilidad; batería de vis; sifón del vacío; condensador de flux; losas de viaje y barrera; cerebro en un frasco; transfusores; estandartes; equipo del vacío, espada carmesí, túnica de tela y curiosidades.
+- **Fallos**: Jade en servidores; avisos de recetas; modelo de la torreta; tecla F con el guantelete; duplicados en la pestaña creativa; errores de hilos; generación del bosque mágico.
+- 96 gametests.
 
 ## Thaumcraft Remaster 1.1 (fix122)
 - **Arte**: 23 texturas de los añadidos rehechas al estilo de TC6 (arnés, cinturón, baúl, sellos nuevos, vainas y judías de maná, mesa de deconstrucción, piedras de las Tierras Exteriores, ojo, tablilla, cerradura, focos, autolanzador).
