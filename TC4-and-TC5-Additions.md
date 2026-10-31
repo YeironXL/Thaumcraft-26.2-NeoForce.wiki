@@ -18,7 +18,7 @@
 | Shock focus | TC4 | `FOCUSSHOCK` (Auromancy) | `TC45_EXTRA_FUENTES.md` |
 | Barrow Den | TC3/TC5 | World structure | `TC45_EXTRA_FUENTES.md` |
 | Large pools in the Outer Lands | TC5 | — | `TC45_EXTRA_FUENTES.md` |
-| The Outer Lands | TC4/TC5 | `OCULUS` (Eldritch) | `OUTER_LANDS_FUENTES.md` — see [[The Outer Lands|The-Outer-Lands]] |
+| The Outer Lands | TC4/TC5 | `OCULUS` (Eldritch) | `OUTER_LANDS_FUENTES.md` — see [The Outer Lands](The-Outer-Lands) |
 
 ## Aura Nodes
 - 6 types: normal, pure, sinister, tainted, hungry and unstable; 3 modifiers: bright, pale and fading.
@@ -48,7 +48,7 @@ Fishing (fishes near water), Fluid transfer (fills containers with liquids) and 
 - **Wisp altar** and **Sinister obelisk**: world structures with a sinister node.
 
 ## Barrow Den
-A mound in plains and savannas with a stone entrance on the west side, zombie and skeleton spawners, a central pit with 3 loot chests and a heavily charged dark node that spawns hostile wisps.
+A mound in plains and savannas with a stone entrance on the west side, zombie and skeleton spawners, a central pit with 3 loot chests and a heavily charged dark node that spawns hostile wisps. Since 1.4 it has a reworked design (see [[World and Creatures|World-and-Creatures]]).
 
 ## Art
 Since 1.1, the textures of every addition are made in TC6's style.
