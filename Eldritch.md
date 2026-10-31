@@ -11,7 +11,7 @@ The category of the otherworldly. It opens with *Into the Eldritch* in [[Fundame
 | Voidseer Pearl | Voidseer Charm (bauble) |
 | Void Thaumaturge Armor | Void armor |
 | Primal Crusher | High-tier tool |
-| Opening the Eye (`OCULUS`) | Access to [[The Outer Lands|The-Outer-Lands]] (an addition, not in TC6) |
+| Opening the Eye (`OCULUS`) | Access to [The Outer Lands](The-Outer-Lands) (an addition, not in TC6) |
 
 ## Warp
 
