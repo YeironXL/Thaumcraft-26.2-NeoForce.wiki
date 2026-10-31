@@ -2,7 +2,36 @@
 
 # Changelog
 
-Summary of the `ESTADO_DEL_PORT_FIX*.md` notes. **Thaumcraft Remaster 1.1 = fix122, 1.0 = fix121.**
+Summary of the `ESTADO_DEL_PORT_FIX*.md` notes. **Thaumcraft Remaster 1.5 = fix126, 1.4 = fix125, 1.3 = fix124, 1.2 = fix123, 1.1 = fix122, 1.0 = fix121.**
+
+## Thaumcraft Remaster 1.5 (fix126)
+- **Balance against netherite**: tools (thaumium 900 uses, void 450, elemental 1900 and netherite tier, Primal Crusher 1400, Crimson Blade 650) and armour (thaumium defense 17, void 20 with toughness 2.5, fortress 20 with toughness 3.5). See [[Differences from TC6|Differences-from-TC6]].
+- **Armour trims**: thaumium, void metal and brass as materials at the smithing table.
+- **Advancements**: a tree of 17 advancements, from the Thaumonomicon to the Primal Crusher.
+- **Compatibility**: common `c:` tags for ingots, nuggets, metal blocks and amber.
+- **Textures**: ingots and nuggets in the current style; tools and armour with more depth and contrast.
+- **Structures**: they appear as often as intended (they almost never generated before) and trees that later grow over them are removed automatically.
+- **Performance**: essentia tubes about 20 times lighter (1200 tubes: from 16.6 to 0.8 ms per tick).
+- **Other**: brighter nodes with Bliss; crystal selection boxes; the jar no longer contains development tools. 102 gametests.
+
+## Thaumcraft Remaster 1.4 (fix125)
+- **Reworked structures**: Barrow Den, Wisp Altar, Sinister Obelisk and Eldritch Obelisk with modern blocks, no longer floating or buried. The Eldritch Obelisk is half as common.
+- **Shaders**: nodes, beams, the flux rift and particles show up with shaderpacks (they were not drawn before); tested with 8 popular shaderpacks.
+- **Sodium**: no more "may be incompatible" warning.
+- **Other**: nodes sound like crystal when struck; crystal selection boxes match the model.
+
+## Thaumcraft Remaster 1.3 (fix124)
+- **Progression**: 13 research entries could not be completed because they asked for items by their 1.12 names (including The Crimson Rites, which blocked the whole Eldritch category). They are now translated or, when they did not exist even in TC6, ignored as in the original.
+- **Recipes**: Triple Meat Treat (sugar and three different meats), needed for the Verdant Heart of Sustenance.
+- **Screens**: crisp small texts at every GUI scale (research table cards, buttons, aspect numbers…); the focal manipulator and turret no longer disconnect the player when opened under lag; clipped labels removed on the spa, void siphon and deconstruction table; JEI keeps clear of the manipulator's side panel.
+- **Jade and JEI**: info for the new blocks (siphon, vis battery, brain jar, condenser, lamps, banners) and help pages.
+- **Other**: obelisk placer (creative), missing texts, unused items hidden from the creative tab, primordial pearl visible.
+- New tests: full research tree (all 164 completed stage by stage), content audit and tube-fed machines. 100 gametests.
+
+## Thaumcraft Remaster 1.2 (fix123)
+- **TC6 blocks and items that were empty**: loot urns, crates and bags; growth and fertility lamps; vis battery; void siphon; flux condenser; travel and barrier paving; brain in a jar; transfusers; banners; void gear, crimson blade, cloth robe and curiosities.
+- **Fixes**: Jade on servers; recipe warnings; turret model; F key with the gauntlet; creative tab duplicates; thread errors; magical forest generation.
+- 96 gametests.
 
 ## Thaumcraft Remaster 1.1 (fix122)
 - **Art**: 23 textures of the additions redone in TC6's style (harness, girdle, trunk, new seals, mana pods and beans, Deconstruction Table, Outer Lands stones, eye, tablet, lock, foci, autocaster).
