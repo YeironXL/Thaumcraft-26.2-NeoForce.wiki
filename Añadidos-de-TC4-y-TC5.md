@@ -18,7 +18,7 @@
 | Foco de Descarga | TC4 | `FOCUSSHOCK` (Auromancia) | `TC45_EXTRA_FUENTES.md` |
 | Guarida túmulo (Barrow Den) | TC3/TC5 | Estructura de mundo | `TC45_EXTRA_FUENTES.md` |
 | Charcos grandes en las Tierras Exteriores | TC5 | — | `TC45_EXTRA_FUENTES.md` |
-| Tierras Exteriores | TC4/TC5 | `OCULUS` (Arcano) | `OUTER_LANDS_FUENTES.md` — ver [[Tierras Exteriores|Outer-Lands]] |
+| Tierras Exteriores | TC4/TC5 | `OCULUS` (Arcano) | `OUTER_LANDS_FUENTES.md` — ver [Tierras Exteriores](Outer-Lands) |
 
 ## Nodos de aura
 - 6 tipos: normal, puro, siniestro, contaminado, hambriento e inestable; 3 modificadores: brillante, pálido y desvaneciente.
@@ -48,7 +48,7 @@ Pescar (pesca cerca del agua), Trasvasar (llena contenedores con líquidos) y Al
 - **Altar de wisps** y **Obelisco siniestro**: estructuras de mundo con un nodo siniestro.
 
 ## Guarida túmulo (Barrow Den)
-Montículo en llanuras y sabanas con entrada de piedra al oeste, generadores de zombi y esqueleto, un foso central con 3 cofres de botín y un nodo oscuro muy cargado que genera fuegos fatuos hostiles.
+Montículo en llanuras y sabanas con entrada de piedra al oeste, generadores de zombi y esqueleto, un foso central con 3 cofres de botín y un nodo oscuro muy cargado que genera fuegos fatuos hostiles. Desde la 1.4 tiene un diseño renovado (ver [[Mundo y criaturas|Mundo-y-criaturas]]).
 
 ## Arte
 Desde la 1.1, las texturas de todos los añadidos están hechas al estilo de TC6.
