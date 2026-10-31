@@ -8,7 +8,7 @@ Primera categoría del Thaumonomicon. Introduce la investigación y desbloquea l
 |---|---|
 | Primeros pasos | Salis Mundus, mesa arcana, taumómetro |
 | Tipos de conocimiento / Elaboración de teorías | Observación (escaneo) y teoría (cartas en la mesa de investigación con papel y tinta) |
-| Flux · Warp | Los dos riesgos de la magia (ver [[Primeros pasos|Primeros-pasos]]) |
+| Flux · Warp | Los dos riesgos de la magia (ver [Primeros pasos](Primeros-pasos)) |
 | Menas · Plantas | Cinabrio, cuarzo, ámbar; plantas mágicas (cinderpearl, shimmerleaf, vishroom…) |
 | Cultivo de cristales | Hacer crecer cúmulos de cristales |
 | Perlas primordiales | Material de alto nivel |
