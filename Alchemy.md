@@ -18,6 +18,6 @@ Working with **essentia** (aspects in liquid form). The base is the **Crucible**
 | Liquid Death · Bottle of Taint | Fluid that dissolves creatures into crystals · taint weapon |
 | Purifying Bath Salts · Sanitizing Soap · Arcane Spa | Purifying Fluid and warp reduction |
 | Everfull Urn · Potion Sprayer | Infinite water with vis · applies potions using essentia |
-| Mana Pods | TC4 addition (see [[TC4 and TC5 Additions|TC4-and-TC5-Additions]]) |
+| Mana Pods | TC4 addition (see [TC4 and TC5 Additions](TC4-and-TC5-Additions)) |
 
 Exact recipes are in the Thaumonomicon and in JEI.
