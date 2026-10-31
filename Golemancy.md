@@ -12,7 +12,7 @@
 
 ## Control seals
 
-| TC6 | TC4 additions (see [[TC4 and TC5 Additions|TC4-and-TC5-Additions]]) |
+| TC6 | TC4 additions (see [TC4 and TC5 Additions](TC4-and-TC5-Additions)) |
 |---|---|
 | Collect, Store, Empty, Provide, Stock, Guard, Butcher, Use, Harvest, Block Breaker, Lumberjack | Fishing, Fluid transfer, Alchemy |
 
