@@ -1,47 +1,32 @@
-🌐 **Español** · [[English|English]]
-
-# Thaumcraft Remaster
-
-**Thaumcraft Remaster** es un port no oficial de **Thaumcraft 6.1.BETA26** (Minecraft 1.12.2, de Azanor) a **Minecraft 26.2 / NeoForge 26.2.0.88**, mantenido por YeironXL.
-
-Repositorio: <https://github.com/YeironXL/Thaumcraft-26.2-NeoForce>
-
-## Estado
-
-| | |
-|---|---|
-| Versión actual | **Thaumcraft Remaster 1.5** (interna: `6.1.BETA26-port.1-fix126`) |
-| Objetivo | Reproducir TC6 BETA26 1:1, más algunos añadidos recuperados de TC4/TC5 |
-| Pruebas | 102 gametests automáticos; cada sistema se ha comprobado en cliente, además de exploración de mundos nuevos y una prueba de rendimiento |
-| Sin probar a fondo | Partidas largas de supervivencia y multijugador |
-
-Contenido portado: investigación y Thaumonomicon, aura (vis/flux), alquimia, artificio, auromancia (focos), infusión, golemancia, warp, criaturas, campeones y jefes. A esto se suman las Tierras Exteriores y varios añadidos de TC4/TC5 (ver [[Añadidos de TC4 y TC5|Añadidos-de-TC4-y-TC5]]).
-
-## Mejoras del Remaster
-
-Además de portar TC6, el Remaster adapta el mod al Minecraft actual (detalles en [[Diferencias con TC6|Diferencias-con-TC6]]):
-
-- Herramientas y armaduras **reequilibradas frente a la netherita**.
-- **Ornamentos de armadura** de thaumium, metal del vacío y latón.
-- Un árbol de **17 logros** que acompaña la progresión.
-- **Estructuras renovadas** que se asientan en el terreno real ([[Mundo y criaturas|Mundo-y-criaturas]]).
-- **Texturas** de metales, herramientas y armaduras al estilo actual.
-- Compatibilidad con **shaderpacks** populares y con mods como Create ([[Compatibilidad|Compatibilidad]]).
-
-## Requisitos rápidos
-
-- Minecraft **26.2** con **NeoForge 26.2.0.88** o superior.
-- Java 25 (el launcher oficial y CurseForge lo incluyen).
-- Opcionales: **Curios** (recomendado, para los baubles), JEI y Jade.
-
-## Enlaces
-
-- [[Instalación|Instalación]]
-- [[Primeros pasos|Primeros-pasos]]
-- Categorías del Thaumonomicon: [[Fundamentos|Fundamentos]] · [[Alquimia|Alquimia]] · [[Artificio|Artificio]] · [[Auromancia|Auromancia]] · [[Infusión|Infusión]] · [[Golemancia|Golemancia]] · [[Arcano (Eldritch)|Arcano-Eldritch]]
-- [[Mundo y criaturas|Mundo-y-criaturas]] · [[Tierras Exteriores|Outer-Lands]]
-- [[Diferencias con TC6|Diferencias-con-TC6]] · [[Compatibilidad|Compatibilidad]]
-- [[Preguntas frecuentes y errores|Preguntas-frecuentes-y-errores]]
-- [[Desarrollo|Desarrollo]] · [[Registro de cambios|Registro-de-cambios]] · [[Créditos y licencia|Créditos-y-licencia]]
-
-> Thaumcraft es obra de Azanor. Este port no es oficial ni está afiliado a su autor. Ver [[Créditos y licencia|Créditos-y-licencia]].
+🌐 [[Español|Inicio]] · English
+Thaumcraft Remaster
+Thaumcraft Remaster is an unofficial port of Thaumcraft 6.1.BETA26 (Minecraft 1.12.2, by Azanor) to Minecraft 26.2 / NeoForge 26.2.0.88, maintained by YeironXL.
+Repository: https://github.com/YeironXL/Thaumcraft-26.2-NeoForce
+Status
+	
+Current version	Thaumcraft Remaster 1.5 (internal: `6.1.BETA26-port.1-fix126`)
+Goal	Reproduce TC6 BETA26 1:1, plus some content brought back from TC4/TC5
+Tests	102 automated gametests; every system has been checked in the client, plus exploration of freshly generated worlds and a performance test
+Not thoroughly tested	Long survival playthroughs and multiplayer
+Ported content: research and the Thaumonomicon, aura (vis/flux), alchemy, artifice, auromancy (foci), infusion, golemancy, warp, creatures, champions and bosses. On top of that: the Outer Lands and several TC4/TC5 additions (see [[TC4 and TC5 Additions|TC4-and-TC5-Additions]]).
+Remaster improvements
+Beyond porting TC6, the Remaster adapts the mod to current Minecraft (details in [[Differences from TC6|Differences-from-TC6]]):
+Tools and armour rebalanced against netherite.
+Armour trims made of thaumium, void metal and brass.
+A tree of 17 advancements that follows progression.
+Reworked structures that sit on the real terrain ([[World and Creatures|World-and-Creatures]]).
+Metal, tool and armour textures in the current style.
+Compatibility with popular shaderpacks and with mods like Create ([[Compatibility|Compatibility]]).
+Quick requirements
+Minecraft 26.2 with NeoForge 26.2.0.88 or newer.
+Java 25 (included with the official launcher and CurseForge).
+Optional: Curios (recommended, for baubles), JEI and Jade.
+Links
+[[Installation|Installation]]
+[[Getting Started|Getting-Started]]
+Thaumonomicon categories: [[Fundamentals|Fundamentals]] · [[Alchemy|Alchemy]] · [[Artifice|Artifice]] · [[Auromancy|Auromancy]] · [[Infusion|Infusion]] · [[Golemancy|Golemancy]] · [[Eldritch|Eldritch]]
+[[World and Creatures|World-and-Creatures]] · [[The Outer Lands|The-Outer-Lands]]
+[[Differences from TC6|Differences-from-TC6]] · [[Compatibility|Compatibility]]
+[[FAQ and Troubleshooting|FAQ-and-Troubleshooting]]
+[[Development|Development]] · [[Changelog|Changelog]] · [[Credits and License|Credits-and-License]]
+> Thaumcraft was created by Azanor. This port is unofficial and not affiliated with its author. See [[Credits and License|Credits-and-License]].
