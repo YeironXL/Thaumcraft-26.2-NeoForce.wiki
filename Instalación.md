@@ -17,7 +17,7 @@
 | **Curios** (recomendado) | curios-neoforge 16.0.0+26.2 | Ranuras de baubles: amuleto, 2 anillos, cinturón, cabeza, cuerpo y charm. Sin Curios no hay ranuras para amuletos, anillos, gafas en la cabeza, cinturón taumostático, etc. |
 | JEI | 30.42.0.237 | Recetas de crisol, mesa arcana, infusión, centrífuga y bonus de fundición; aspectos en tooltips |
 | Jade | 26.2.10 | Información de frascos, crisol, matriz de infusión, tubos, centrífuga, gólems… |
-| Sodium / Iris | Sodium 0.9.2, Iris 1.11.4 | Compatibles. Ver [[Compatibilidad|Compatibilidad]] |
+| Sodium / Iris | Sodium 0.9.2, Iris 1.11.4 | Compatibles. Ver [Compatibilidad](Compatibilidad) |
 
 ## Instalación con CurseForge
 
