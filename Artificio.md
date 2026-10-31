@@ -18,6 +18,6 @@ Dispositivos mágicos y mecánicos.
 | Ballestas automáticas · Taladro arcano | Torretas y excavación automática |
 | Garfio arcano | Gancho |
 | Generador alimentado por vis | 1 vis → 1000 FE |
-| Arnés y cinturón taumostáticos · Mesa de deconstrucción | Añadidos de TC4 (ver [[Añadidos de TC4 y TC5|Añadidos-de-TC4-y-TC5]]) |
+| Arnés y cinturón taumostáticos · Mesa de deconstrucción | Añadidos de TC4 (ver [Añadidos de TC4 y TC5](Añadidos-de-TC4-y-TC5)) |
 
 Las **gafas de revelación** también se usan aquí: muestran datos en el relé, el oído arcano y en contenedores de esencia.
