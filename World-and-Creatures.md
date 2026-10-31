@@ -13,7 +13,17 @@
 | **Magical Forest** biome | Generates in the Overworld with its decoration |
 | Eerie and Eldritch biomes | Registered but not generated, same as TC6 |
 | Tainted Lands | The taint biome |
-| Aura nodes, Eldritch Obelisk, Wisp altar, Sinister obelisk, Barrow Den | TC4/TC5 additions ([[TC4 and TC5 Additions|TC4-and-TC5-Additions]], [[The Outer Lands|The-Outer-Lands]]) |
+| Aura nodes, Eldritch Obelisk, Wisp altar, Sinister obelisk, Barrow Den | TC4/TC5 additions ([TC4 and TC5 Additions](TC4-and-TC5-Additions), [The Outer Lands](The-Outer-Lands)) |
+
+## Structures (reworked in 1.4)
+The TC4/TC5 structures were redesigned to fit current Minecraft, keeping the same layout, loot, spawners and nodes. They look for firm, fairly flat ground, rest on foundations and clear the trees that would cover them.
+
+| Structure | Where | What it has |
+|---|---|---|
+| Barrow Den | Plains and savannas | Mound with standing stones, tuff entrance with a lantern, roots and cobwebs inside, decorated pots and suspicious gravel in the pit |
+| Wisp altar | Dark forest, magical forest | Ancient stone platform with pillars, black candles, moss and lichen; a clearing around it |
+| Sinister obelisk | Swamps and dark forest | Obsidian spire on blackstone with soul lanterns; in swamps, on a mud islet with mangrove roots |
+| Eldritch Obelisk | Any biome | Ring of broken eldritch pillars and sculk spreading over the ground (half as common as in TC4) |
 
 ## Creatures
 
