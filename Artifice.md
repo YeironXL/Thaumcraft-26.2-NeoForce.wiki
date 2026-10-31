@@ -18,6 +18,6 @@ Magical and mechanical devices.
 | Automated Crossbows · Arcane Bore | Turrets and automatic mining |
 | Arcane Grappler | Grappling hook |
 | Vis Generator | 1 vis → 1000 FE |
-| Thaumostatic Harness and Girdle · Deconstruction Table | TC4 additions (see [[TC4 and TC5 Additions|TC4-and-TC5-Additions]]) |
+| Thaumostatic Harness and Girdle · Deconstruction Table | TC4 additions (see [TC4 and TC5 Additions](TC4-and-TC5-Additions)) |
 
 **Goggles of Revealing** are also used here: they show data on the relay, the Arcane Ear and essentia containers.
