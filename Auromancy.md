@@ -23,4 +23,4 @@ Three sizes: lesser, advanced and greater focus (more complexity allowed). The *
 | Recharge Pedestal | Recharges items with vis |
 | Amulet of Vis · Vis Battery | Vis recharging and storage |
 | Workbench Charger | Powers the Arcane Workbench with vis from a 3×3 chunk area |
-| Aura Nodes, Node in a Jar, Ward, Primal Chaos and Shock foci, Sinister shrines | TC4/TC5 additions (see [[TC4 and TC5 Additions|TC4-and-TC5-Additions]]) |
+| Aura Nodes, Node in a Jar, Ward, Primal Chaos and Shock foci, Sinister shrines | TC4/TC5 additions (see [TC4 and TC5 Additions](TC4-and-TC5-Additions)) |
