@@ -1,23 +1,23 @@
-🌐 [[Español|Alquimia]] · **English**
+🌐 [[Español|Artificio]] · **English**
 
-# Alchemy
+# Artifice
 
-Working with **essentia** (aspects in liquid form). The base is the **Crucible** (cauldron + Salis Mundus, over a heat source).
+Magical and mechanical devices.
 
-## Main blocks and items
-
-| Item | What it does |
+| Research | Contents |
 |---|---|
-| Crucible | Dissolves items into aspects; with a catalyst it makes alchemy recipes. Respects the order aspects were added |
-| Alumentum | Fuel and throwable explosive |
-| Metallurgy / Metal Purification | Thaumium and ore purification |
-| Essentia Smeltery (basic, thaumium, void metal) | Distills items into essentia; bellows and venting ports improve it |
-| Arcane Alembics, Warded Jars, labels | Essentia storage and filtering |
-| Essentia Tubes (and variants) | Transport; the Essentia Centrifuge splits compound aspects |
-| Alchemical automation (Thaumatorium) | Multiblock that crafts crucible recipes from piped essentia |
-| Liquid Death · Bottle of Taint | Fluid that dissolves creatures into crystals · taint weapon |
-| Purifying Bath Salts · Sanitizing Soap · Arcane Spa | Purifying Fluid and warp reduction |
-| Everfull Urn · Potion Sprayer | Infinite water with vis · applies potions using essentia |
-| Mana Pods | TC4 addition (see [TC4 and TC5 Additions](TC4-and-TC5-Additions)) |
+| Basic Artifice | First arcane items |
+| Hungry Chest | A chest that absorbs items |
+| Arcane Levitator | Levitates entities (range 4/8/16/32 with the dial) |
+| Infernal Furnace · Arcane Bellows | Smelts items thrown into the lava with a smelting bonus; bellows speed it up |
+| Redstone Relay · Arcane Ear | Configurable signals · detects note blocks |
+| Thaumic Dioptra | 13×13 vis/flux map |
+| Mirror magic | Linked Magic Mirrors and Essentia Mirrors, Magic Hand Mirror |
+| Arcane Lamp, Lamp of Growth, Lamp of Fertility | Lighting and help for crops/animals |
+| Arcane Pattern Crafter | Autocrafting with 10 modes |
+| Automated Crossbows · Arcane Bore | Turrets and automatic mining |
+| Arcane Grappler | Grappling hook |
+| Vis Generator | 1 vis → 1000 FE |
+| Thaumostatic Harness and Girdle · Deconstruction Table | TC4 additions (see [TC4 and TC5 Additions](TC4-and-TC5-Additions)) |
 
-Exact recipes are in the Thaumonomicon and in JEI.
+**Goggles of Revealing** are also used here: they show data on the relay, the Arcane Ear and essentia containers.
