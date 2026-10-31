@@ -15,8 +15,30 @@ El objetivo es reproducir TC6 6.1.BETA26 tal cual. Estas son las diferencias **d
 | Aspectos de otros mods | — | Opcionales para Create, Mekanism, Farmer's Delight y etiquetas `c:` |
 | Niebla del warp con shaderpacks | Niebla exponencial | Con shaderpack se envía una niebla lineal equivalente; cada shaderpack decide si la usa |
 | Baúl viajero | No existe | Además de lo de TC4, se recoge golpeándolo su dueño (cae con su contenido) |
-| Tierras Exteriores | Solo bioma y restos | Dimensión completa recreada (ver [[Tierras Exteriores|Outer-Lands]]) |
+| Tierras Exteriores | Solo bioma y restos | Dimensión completa recreada (ver [Tierras Exteriores](Outer-Lands)) |
 | Integraciones | — | JEI y Jade opcionales |
+| Ornamentos de armadura | No existen | Thaumium, metal del vacío y latón como materiales en la mesa de herrería |
+| Logros | No tiene | Árbol de 17 logros que sigue la progresión |
+| Estructuras de TC4/TC5 | — | Rediseñadas con bloques actuales y arqueología; se asientan en el terreno real |
+| Texturas de metales y equipo | Estilo 1.12 | Lingotes y pepitas al estilo actual; herramientas y armaduras con más volumen y contraste |
+| Tubos de esencia | — | Optimizados (mismo comportamiento, unas 20 veces menos coste) |
+
+## Equilibrio frente a la netherita (1.5)
+TC6 se diseñó antes de que existiera la netherita, y varios de sus materiales quedaban por debajo del equipo normal actual. Se mantiene el carácter de cada uno: el thaumium es el más encantable y el equipo del vacío, el primordial y el carmesí se reparan solos.
+
+| Herramientas | Durabilidad | Velocidad | Daño extra | Nivel |
+|---|---|---|---|---|
+| Thaumium | 500 → 900 | 7 → 7,5 | 2,5 | Diamante |
+| Metal del vacío | 150 → 450 | 8 → 9 | 3 → 3,5 | Netherita |
+| Elementales | 1500 → 1900 | 9 → 9,5 | 3 → 3,5 | Diamante → Netherita |
+| Trituradora primordial | 500 → 1400 | 8 → 10 | 4 → 4,5 | Netherita |
+| Hoja carmesí | 200 → 650 | 8 → 9 | 3,5 → 4 | Netherita |
+
+| Armaduras | Durabilidad | Defensa total | Dureza | Resistencia al empuje |
+|---|---|---|---|---|
+| Thaumium | 25 → 30 | 15 → 17 | 1 → 1,5 | 0 |
+| Metal del vacío | 10 → 22 | 20 | 1 → 2,5 | 0 → 0,05 |
+| Fortaleza | 40 → 42 | 19 → 20 | 3 → 3,5 | 0 → 0,1 |
 
 ## Igual que en TC6 (a menudo se confunde)
 - Los biomas Eerie y Eldritch están registrados pero no generan.
