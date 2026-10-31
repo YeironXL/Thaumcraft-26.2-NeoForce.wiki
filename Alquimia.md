@@ -18,6 +18,6 @@ Trabajo con **esencia** (aspectos en forma líquida). Base: el **crisol** (calde
 | Muerte líquida · Corrupción embotellada | Fluido que disuelve criaturas en cristales · arma de taint |
 | Sales de baño · Jabón de la cordura · Balneario arcano | Fluido purificador y reducción del warp |
 | Urna siempre llena · Rociador de pociones | Agua infinita con vis · aplica pociones con esencia |
-| Vainas de maná | Añadido de TC4 (ver [[Añadidos de TC4 y TC5|Añadidos-de-TC4-y-TC5]]) |
+| Vainas de maná | Añadido de TC4 (ver [Añadidos de TC4 y TC5](Añadidos-de-TC4-y-TC5)) |
 
 Las recetas exactas están en el Thaumonomicon y en JEI.
