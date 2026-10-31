@@ -11,7 +11,7 @@ Categoría de lo sobrenatural (en el juego se llama **Arcano**). Se abre con *Ad
 | Perla del vidente del vacío | Amuleto del vidente del vacío (bauble) |
 | Armadura de taumaturgo del vacío | Armadura del vacío |
 | Triturador primigenio | Herramienta de alto nivel |
-| Abrir el Ojo (`OCULUS`) | Acceso a las [[Tierras Exteriores|Outer-Lands]] (añadido, no está en TC6) |
+| Abrir el Ojo (`OCULUS`) | Acceso a las [Tierras Exteriores](Outer-Lands) (añadido, no está en TC6) |
 
 ## Warp
 
