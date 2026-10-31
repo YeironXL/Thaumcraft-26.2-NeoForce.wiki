@@ -10,12 +10,23 @@ Repositorio: <https://github.com/YeironXL/Thaumcraft-26.2-NeoForce>
 
 | | |
 |---|---|
-| Versión actual | **Thaumcraft Remaster 1.1** (interna: `6.1.BETA26-port.1-fix122`) |
+| Versión actual | **Thaumcraft Remaster 1.5** (interna: `6.1.BETA26-port.1-fix126`) |
 | Objetivo | Reproducir TC6 BETA26 1:1, más algunos añadidos recuperados de TC4/TC5 |
-| Pruebas | 87 gametests automáticos; cada sistema se ha comprobado en cliente |
+| Pruebas | 102 gametests automáticos; cada sistema se ha comprobado en cliente, además de exploración de mundos nuevos y una prueba de rendimiento |
 | Sin probar a fondo | Partidas largas de supervivencia y multijugador |
 
 Contenido portado: investigación y Thaumonomicon, aura (vis/flux), alquimia, artificio, auromancia (focos), infusión, golemancia, warp, criaturas, campeones y jefes. A esto se suman las Tierras Exteriores y varios añadidos de TC4/TC5 (ver [[Añadidos de TC4 y TC5|Añadidos-de-TC4-y-TC5]]).
+
+## Mejoras del Remaster
+
+Además de portar TC6, el Remaster adapta el mod al Minecraft actual (detalles en [[Diferencias con TC6|Diferencias-con-TC6]]):
+
+- Herramientas y armaduras **reequilibradas frente a la netherita**.
+- **Ornamentos de armadura** de thaumium, metal del vacío y latón.
+- Un árbol de **17 logros** que acompaña la progresión.
+- **Estructuras renovadas** que se asientan en el terreno real ([[Mundo y criaturas|Mundo-y-criaturas]]).
+- **Texturas** de metales, herramientas y armaduras al estilo actual.
+- Compatibilidad con **shaderpacks** populares y con mods como Create ([[Compatibilidad|Compatibilidad]]).
 
 ## Requisitos rápidos
 
