@@ -4,7 +4,7 @@
 
 ## Requisitos
 - **JDK 25** (probado con Temurin 25.0.4). Gradle 9.2.1 se descarga solo mediante el wrapper.
-- Versiones en `gradle.properties`: `minecraft_version=26.2`, `neo_version=26.2.0.88`, `mod_version=6.1.BETA26-port.1-fix122`.
+- Versiones en `gradle.properties`: `minecraft_version=26.2`, `neo_version=26.2.0.88`, `mod_version=6.1.BETA26-port.1-fix123`.
 
 ## Compilar y ejecutar
 
